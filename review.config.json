@@ -1,0 +1,7 @@
+{
+  "ignore": ["*.lock", "*.map", "*.min.js", "*.min.css"],
+  "priority": ["src", "lib", "api", "service"],
+  "mode": "normal",
+  "maxChunkLines": 300,
+  "concurrency": 3
+}

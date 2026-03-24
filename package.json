@@ -1,0 +1,19 @@
+{
+  "name": "ai-pr-reviewer",
+  "version": "1.0.0",
+  "description": "AI-powered PR code reviewer using Claude",
+  "type": "module",
+  "bin": {
+    "review-pr": "./bin/review-pr.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "review": "node bin/review-pr.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
